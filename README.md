@@ -135,3 +135,4 @@ Exemples de questions :
 **La base de données est vide**
 → Supprimez `library.db` et relancez `app.py` pour réinitialiser avec les données exemple.
 "# bib_chatbot" 
+"# PS-PROJECT" 
